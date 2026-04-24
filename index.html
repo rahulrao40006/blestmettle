@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamStream AI | The Last Financial App You'll Ever Need</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    
+    <nav>
+        <div class="logo">Scam<span>Stream</span> AI</div>
+        <div class="user-profile">
+            <span id="user-status">Status: 🚩 Dangerously Liquid</span>
+            <div class="avatar"></div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Sidebar -->
+        <aside>
+            <div class="menu-item active">Dashboard</div>
+            <div class="menu-item">YOLO Calculator</div>
+            <div class="menu-item">Debt Multiplier</div>
+            <div class="menu-item">Ponzi Tracker</div>
+            <div class="menu-item">Exit Plan (Coming Never)</div>
+        </aside>
+
+        <!-- Content -->
+        <section class="dashboard">
+            <header>
+                <h1>Welcome back, <span class="highlight">Future Broke Person</span></h1>
+                <p>Our AI has detected that you still have money in your savings account. Let's fix that.</p>
+            </header>
+
+            <div class="grid">
+                <!-- Financial Snapshot -->
+                <div class="card glass">
+                    <h3>Financial Snapshot</h3>
+                    <div class="stat">
+                        <label>Income</label>
+                        <span class="value">₹ 45,000</span>
+                    </div>
+                    <div class="stat">
+                        <label>Expenses (Vibe-based)</label>
+                        <span class="value red">₹ 82,000</span>
+                    </div>
+                    <div class="stat">
+                        <label>Savings</label>
+                        <span class="value">₹ 12 (Found in sofa)</span>
+                    </div>
+                </div>
+
+                <!-- AI Recommendation -->
+                <div class="card glass recommendation">
+                    <div class="ai-badge">AI INSIGHT</div>
+                    <h3>Your Next Move</h3>
+                    <p id="ai-advice">"You have ₹5,000 left for groceries. Our AI suggests putting it all into 50x leveraged Dogecoin options because it's a full moon in Mumbai."</p>
+                    <button class="btn-primary" onclick="generateBadAdvice()">Get New Disaster</button>
+                </div>
+
+                <!-- Forecasting -->
+                <div class="card glass chart-card">
+                    <h3>Bankruptcy Forecast</h3>
+                    <div class="chart-placeholder">
+                        <div class="bar" style="height: 20%;"></div>
+                        <div class="bar" style="height: 40%;"></div>
+                        <div class="bar" style="height: 70%;"></div>
+                        <div class="bar" style="height: 100%; background: var(--danger);"></div>
+                    </div>
+                    <p class="chart-label">Predicted Net Worth by Tuesday</p>
+                </div>
+
+                <!-- Debt Management -->
+                <div class="card glass debt-card">
+                    <h3>Debt Maximizer</h3>
+                    <p>Why pay off one loan when you can take a second, larger loan to pay the interest on the first one?</p>
+                    <div class="risk-slider">
+                        <label>Risk Level: <span id="risk-val">SUICIDAL</span></label>
+                        <input type="range" min="1" max="3" value="3" disabled>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Disclaimer: This AI is for entertainment purposes. Following its advice will lead to immediate financial ruin. We are not SEBI registered, obviously.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
